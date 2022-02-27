@@ -7,7 +7,7 @@ cd chrome100
 ```
 2. Install modules
 ```sh
-npm run install
+npm install
 ```
 3. Start the server
 ```sh
