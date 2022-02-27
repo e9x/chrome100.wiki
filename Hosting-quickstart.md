@@ -4,9 +4,9 @@ Deploying Chrome100 is very easy.
 ```sh
 git clone https://github.com/sysce/chrome100.git
 cd chrome100
-```sh
-2. Install modules
 ```
+2. Install modules
+```sh
 npm run install
 ```
 3. Start the server
