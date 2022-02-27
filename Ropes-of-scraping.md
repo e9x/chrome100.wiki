@@ -4,4 +4,4 @@ dl.google.com link structure:
 
 `https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_CHROMEOS.VERSION.ID_CODENAME_recovery_stable-channel_mp-vFIRMWARE-VERSION.bin.zip`
 
-We can get all fields such as the chromeos version, codename, and firmware through scraping. Our scripts collect data from many Google services such as [https://cros-updates-serving.appspot.com/](CrOS Updates Serving) and [Google's own blog](https://chromereleases.googleblog.com/search/label/Chrome%20OS?max-results=700).
+We can get all fields such as the chromeos version, codename, and firmware through scraping. Our scripts collect data from many Google services such as [CrOS Updates Serving](https://cros-updates-serving.appspot.com/) and [Google's blog](https://chromereleases.googleblog.com/search/label/Chrome%20OS?max-results=700).
