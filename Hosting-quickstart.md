@@ -11,9 +11,9 @@ npm install
 ```
 3. Start the server
 ```sh
-npm run server
+node ./app.js
 ```
 4. Optional: Start the server on a port and host
 ```sh
-npm run server -- --port 8080 --host 8.8.8.8
+node ./app.js --port 8080 --host 8.8.8.8
 ```
