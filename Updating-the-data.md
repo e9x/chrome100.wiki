@@ -5,11 +5,15 @@ This is assuming you followed the steps in [[Hosting quickstart]].
 1. Enter the cloned repository
 2. Run the update script
 ```sh
-npm run update
+node ./app.js updateEdgeDL
 ```
-3. Once finished, run the server
+3. Sync the new data
 ```sh
-npm run server
+node ./app.js sync
+```
+4. Once finished, run the server
+```sh
+node ./app.js server
 ```
 
 The server will begin collecting data for new versions/boards. This process may take up to an hour but usually takes 10 minutes because of how efficient it is.
