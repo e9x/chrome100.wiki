@@ -18,7 +18,7 @@ Optional: Start the server on a port and host
 npm start -- --port 8080 --host 8.8.8.8
 ```
 
-Optional: Start the server on a port and host using PM2
+Optional: Start the server on a port and host using [PM2](https://pm2.keymetrics.io/)
 ```sh
 pm2 start npm --name chrome100 -- start -- --port 8080 --host 8.8.8.8
 ```
