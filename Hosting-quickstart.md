@@ -11,9 +11,14 @@ npm install
 ```
 3. Start the server
 ```sh
-node ./cli/server.js server
+npm start
 ```
-4. Optional: Start the server on a port and host
+Optional: Start the server on a port and host
 ```sh
-node ./cli/server.js --port 8080 --host 8.8.8.8
+npm start -- --port 8080 --host 8.8.8.8
+```
+
+Optional: Start the server on a port and host using PM2
+```sh
+pm2 start npm --name chrome100 -- start -- --port 8080 --host 8.8.8.8
 ```
