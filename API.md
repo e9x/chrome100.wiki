@@ -4,7 +4,7 @@ Chrome100 offers an API for anyone to use.
 
 | Method | Endpoint                                    |
 | ------ | ------------------------------------------- |
-| `GET`  | [https://chrome100.dev/download](/download) |
+| `GET`  | [https://chrome100.dev/api/download](/api/download) |
 
 Search Query:
 
@@ -23,7 +23,7 @@ Returns a JSON object containing pairs of board names and arrays of chrome versi
 
 | Method | Endpoint                            |
 | ------ | ----------------------------------- |
-| `GET`  | [https://chrome100.dev/data](/data) |
+| `GET`  | [https://chrome100.dev/api/data](/api/data) |
 
 Response Headers:
 
