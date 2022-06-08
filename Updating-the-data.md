@@ -5,11 +5,11 @@ This is assuming you followed the steps in [[Hosting quickstart]].
 1. Enter the cloned repository
 2. Run the update script
 ```sh
-node ./app.js updateEdgeDL
+node ./cli/updateEdgeDL
 ```
 3. Sync the new data
 ```sh
-node ./app.js sync
+node ./cli/sync.js
 ```
 4. Once finished, run the server
 ```sh
