@@ -9,7 +9,11 @@ cd chrome100
 ```sh
 npm install
 ```
-3. Start the server
+3. Build the website
+```sh
+npm run build
+```
+4. Start the server
 ```sh
 npm start
 ```
