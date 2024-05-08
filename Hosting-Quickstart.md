@@ -5,7 +5,7 @@ Deploying Chrome100 is straightforward.
 1. Clone the repository
 
 ```sh
-git clone https://github.com/sysce/chrome100.git
+git clone https://github.com/e9x/chrome100.git
 cd chrome100
 ```
 
@@ -21,10 +21,10 @@ npm install
 npm run build
 ```
 
-4. Start Next.js
+4. Start the server
 
 ```sh
-npm start
+node ./dist/entry.mjs
 ```
 
 ## Development
